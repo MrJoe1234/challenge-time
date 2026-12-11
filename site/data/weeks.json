@@ -1,0 +1,37 @@
+{
+  "weeks": [
+    {
+      "id": "example-week",
+      "title": "Example Week",
+      "start": "2026-12-07",
+      "lessons": [
+        {
+          "id": "example-maths-1",
+          "day": "Monday",
+          "subject": "Maths",
+          "emoji": "🔢",
+          "title": "Adding 3-digit numbers",
+          "objective": "add two 3-digit numbers using column addition.",
+          "challenges": {
+            "mild": "Work out 234 + 152 and 401 + 326. Use the column method and check each answer with a friend.",
+            "spicy": ["Work out 367 + 258 (watch out for exchanging!).", "Now make up your own sum that needs TWO exchanges."],
+            "hot": "Use the digits 1 to 6 once each to make two 3-digit numbers. Can you make a total as close to 1,000 as possible? Explain how you did it."
+          }
+        },
+        {
+          "id": "example-english-1",
+          "day": "Monday",
+          "subject": "English",
+          "emoji": "✏️",
+          "title": "Expanded noun phrases",
+          "objective": "use adjectives and prepositions to describe a noun.",
+          "challenges": {
+            "mild": "Add two adjectives to each noun: the dragon, a castle, the forest.",
+            "spicy": "Write three sentences about the dragon using an expanded noun phrase with a preposition (e.g. the scaly dragon beneath the bridge).",
+            "hot": "Write a short paragraph describing the dragon's cave. Use at least four expanded noun phrases and make your reader feel nervous!"
+          }
+        }
+      ]
+    }
+  ]
+}

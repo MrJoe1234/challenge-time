@@ -1,0 +1,4 @@
+# Clean, stable links for QR codes. All handled by the single-page app.
+/l/*       /index.html   200
+/w/*       /index.html   200
+/teacher   /index.html   200

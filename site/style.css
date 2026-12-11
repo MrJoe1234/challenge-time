@@ -1,0 +1,38 @@
+:root{--bg:#fff8ef;--ink:#2b2340;--muted:#6b6380;--card:#fff;--mild:#2fb36d;--spicy:#ff9f1c;--hot:#e63946;--accent:#ff7a3d;--r:18px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Trebuchet MS","Segoe UI",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.top{background:var(--accent);padding:12px 16px}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:1.3rem}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:1.7rem;line-height:1.2;margin:.4em 0 .2em}
+h2{font-size:1.25rem;margin:1.2em 0 .4em}
+.sub{color:var(--muted);margin:0 0 1em}
+.lesson-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.lesson-link{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:var(--r);padding:14px 16px;text-decoration:none;box-shadow:0 2px 0 rgba(0,0,0,.08);border:2px solid #f0e4d4}
+.lesson-link:active{transform:translateY(1px)}
+.emoji{font-size:2rem;line-height:1}
+.lesson-link b{display:block;font-size:1.1rem}
+.lesson-link small{color:var(--muted);font-size:.9rem}
+.objective{background:#fff;border-left:6px solid var(--accent);border-radius:10px;padding:10px 14px;margin:0 0 16px}
+.challenge{background:var(--card);border-radius:var(--r);padding:16px;margin:0 0 14px;border:3px solid;position:relative}
+.challenge.mild{border-color:var(--mild)} .challenge.spicy{border-color:var(--spicy)} .challenge.hot{border-color:var(--hot)}
+.tag{display:inline-block;color:#fff;font-weight:800;border-radius:999px;padding:2px 12px;font-size:.95rem;margin-bottom:6px}
+.mild .tag{background:var(--mild)} .spicy .tag{background:var(--spicy);color:#2b2340} .hot .tag{background:var(--hot)}
+.challenge p{margin:.3em 0;font-size:1.1rem}
+.challenge ul{margin:.3em 0;padding-left:1.2em}
+.done-btn{margin-top:10px;font:inherit;font-weight:700;border:2px solid currentColor;background:#fff;border-radius:999px;padding:8px 16px;cursor:pointer;min-height:44px}
+.challenge.done{opacity:.85}
+.challenge.done .done-btn{background:var(--ink);color:#fff;border-color:var(--ink)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.pill{display:inline-block;background:#fff;border:2px solid #f0e4d4;border-radius:999px;padding:8px 14px;text-decoration:none;font-weight:700;min-height:44px}
+.loading,.empty{color:var(--muted)}
+/* teacher page */
+.t-week{background:#fff;border-radius:var(--r);padding:12px 16px;margin:0 0 16px;border:2px solid #f0e4d4}
+.t-row{display:flex;gap:14px;align-items:center;padding:10px 0;border-top:1px dashed #eadfce}
+.t-row:first-of-type{border-top:0}
+.qr{width:110px;height:110px;flex:none;background:#fff}
+.qr img,.qr svg{width:100%;height:100%;image-rendering:pixelated}
+.t-row code{font-size:.8rem;word-break:break-all;color:var(--muted)}
+.t-row button{font:inherit;font-size:.85rem;margin:4px 6px 0 0;padding:6px 10px;border-radius:8px;border:1px solid #ccc;background:#fafafa;cursor:pointer}
+@media print{.top,.nav,.t-row button{display:none}.t-week{break-inside:avoid;border:0}body{background:#fff}}
