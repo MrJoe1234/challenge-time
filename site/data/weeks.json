@@ -1,4 +1,13 @@
 {
+  "cooking": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "Joe",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "Joe",
+    "Sunday": "Joe"
+  },
   "weeks": [
     {
       "id": "example-week",
@@ -14,7 +23,10 @@
           "objective": "add two 3-digit numbers using column addition.",
           "challenges": {
             "mild": "Work out 234 + 152 and 401 + 326. Use the column method and check each answer with a friend.",
-            "spicy": ["Work out 367 + 258 (watch out for exchanging!).", "Now make up your own sum that needs TWO exchanges."],
+            "spicy": [
+              "Work out 367 + 258 (watch out for exchanging!).",
+              "Now make up your own sum that needs TWO exchanges."
+            ],
             "hot": "Use the digits 1 to 6 once each to make two 3-digit numbers. Can you make a total as close to 1,000 as possible? Explain how you did it."
           }
         },
