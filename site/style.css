@@ -36,3 +36,12 @@ h2{font-size:1.25rem;margin:1.2em 0 .4em}
 .t-row code{font-size:.8rem;word-break:break-all;color:var(--muted)}
 .t-row button{font:inherit;font-size:.85rem;margin:4px 6px 0 0;padding:6px 10px;border-radius:8px;border:1px solid #ccc;background:#fafafa;cursor:pointer}
 @media print{.top,.nav,.t-row button{display:none}.t-week{break-inside:avoid;border:0}body{background:#fff}}
+/* cooking rota */
+.cooking{background:#fff;border-radius:var(--r);padding:12px 16px;margin:18px 0;border:2px solid #f0e4d4}
+.cooking h2{margin:.2em 0 .3em}
+.cook-today{font-size:1.15rem;margin:0 0 .6em}
+.cook-list{list-style:none;padding:0;margin:0}
+.cook-list li{display:flex;justify-content:space-between;padding:8px 10px;border-top:1px dashed #eadfce}
+.cook-list li:first-child{border-top:0}
+.cook-list li.today{background:#fff1e6;border-radius:10px;font-weight:700}
+.tbc{color:var(--muted);font-weight:400;font-style:italic}

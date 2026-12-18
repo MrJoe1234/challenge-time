@@ -32,6 +32,31 @@
       '</span><span><b>' + esc(l.subject) + ": " + esc(l.title) + "</b><small>" + esc(l.day || "") + "</small></span></a></li>";
   }
 
+  // Cooking rota: data.cooking maps day name -> cook ("" = not decided yet).
+  var DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+  function todayName() { return DAYS[(new Date().getDay() + 6) % 7]; }
+  function cookingRota(data, full) {
+    var rota = data.cooking;
+    if (!rota) return "";
+    var today = todayName();
+    var cook = function (d) { return rota[d] ? esc(rota[d]) : '<span class="tbc">Not decided</span>'; };
+    var html = '<section class="cooking"><h2>🍳 Who\'s cooking?</h2>' +
+      '<p class="cook-today">Today (' + today + "): <b>" + cook(today) + "</b></p>";
+    if (full) {
+      html += '<ul class="cook-list">' + DAYS.map(function (d) {
+        return '<li' + (d === today ? ' class="today"' : "") + "><span>" + d + "</span><b>" + cook(d) + "</b></li>";
+      }).join("") + "</ul>";
+    } else {
+      html += '<a class="pill" href="/cooking">See the whole week</a>';
+    }
+    return html + "</section>";
+  }
+  function renderCooking(data) {
+    document.title = "Who's cooking? – Challenge Time!";
+    app.innerHTML = cookingRota(data, true) || '<p class="empty">No cooking rota yet.</p>';
+    app.innerHTML += '<div class="nav"><a class="pill" href="/">← This week\'s challenges</a></div>';
+  }
+
   function renderWeek(data, week) {
     if (!week) { app.innerHTML = '<p class="empty">No challenges yet. Check back soon!</p>'; return; }
     document.title = week.title + " – Challenge Time!";
@@ -41,6 +66,7 @@
       "<h1>" + esc(week.title) + "</h1>" +
       '<p class="sub">Pick your lesson, then choose your challenge!</p>' +
       '<ul class="lesson-list">' + week.lessons.map(lessonCard).join("") + "</ul>" +
+      cookingRota(data, false) +
       (others.length ? "<h2>Other weeks</h2><div class=\"nav\">" + others.map(function (w) {
         return '<a class="pill" href="/w/' + esc(w.id) + '">' + esc(w.title) + "</a>";
       }).join("") + "</div>" : "");
@@ -122,6 +148,7 @@
       var id = m ? decodeURIComponent(m[1]) : params.get("week");
       return renderWeek(data, data.weeks.filter(function (w) { return w.id === id; })[0] || currentWeek(data.weeks));
     }
+    if (path === "/cooking" || params.has("cooking")) return renderCooking(data);
     if (path === "/teacher" || params.has("teacher")) return renderTeacher(data);
     renderWeek(data, currentWeek(data.weeks));
   }
