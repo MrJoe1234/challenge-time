@@ -1,0 +1,8 @@
+{
+  "name": "challenge-time",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "dependencies": { "@netlify/blobs": "^11.1.15" },
+  "devDependencies": { "@netlify/functions": "^7.1.1" }
+}

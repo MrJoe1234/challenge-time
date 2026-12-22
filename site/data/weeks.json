@@ -1,34 +1,357 @@
 {
   "weeks": [
     {
-      "id": "example-week",
-      "title": "Example Week",
-      "start": "2026-12-07",
+      "id": "2027-01-04",
+      "title": "Term 2A Week 1",
+      "start": "2027-01-04",
       "lessons": [
         {
-          "id": "example-maths-1",
-          "day": "Monday",
+          "id": "2027-01-04-maths-1",
+          "day": "Lesson 1",
           "subject": "Maths",
           "emoji": "🔢",
-          "title": "Adding 3-digit numbers",
-          "objective": "add two 3-digit numbers using column addition.",
+          "title": "What is a denominator?",
+          "objective": "understand the denominator of a unit fraction.",
           "challenges": {
-            "mild": "Work out 234 + 152 and 401 + 326. Use the column method and check each answer with a friend.",
-            "spicy": ["Work out 367 + 258 (watch out for exchanging!).", "Now make up your own sum that needs TWO exchanges."],
-            "hot": "Use the digits 1 to 6 once each to make two 3-digit numbers. Can you make a total as close to 1,000 as possible? Explain how you did it."
+            "mild": [
+              "Draw a rectangle. Split it into 4 equal parts and shade 1 part.",
+              "Write the fraction you have shaded.",
+              "Finish the sentence: The denominator is ___ because there are ___ equal parts."
+            ],
+            "spicy": [
+              "Draw three rectangles that are the same size. Show 1/6 in a different way in each one.",
+              "Choose one of your drawings. Explain how you know it shows 1/6. Use the words equal parts and denominator."
+            ],
+            "hot": [
+              "Two squares are 1/5 of a shape. How many squares are in the whole shape? Draw two different shapes it could be.",
+              "Sam says, \"My shape has 3 parts and 1 part is shaded, so it must show 1/3.\" Is Sam always right? Draw a picture to prove it."
+            ]
           }
         },
         {
-          "id": "example-english-1",
-          "day": "Monday",
-          "subject": "English",
-          "emoji": "✏️",
-          "title": "Expanded noun phrases",
-          "objective": "use adjectives and prepositions to describe a noun.",
+          "id": "2027-01-04-maths-2",
+          "day": "Lesson 2",
+          "subject": "Maths",
+          "emoji": "🔢",
+          "title": "Comparing unit fractions",
+          "objective": "compare and order unit fractions.",
           "challenges": {
-            "mild": "Add two adjectives to each noun: the dragon, a castle, the forest.",
-            "spicy": "Write three sentences about the dragon using an expanded noun phrase with a preposition (e.g. the scaly dragon beneath the bridge).",
-            "hot": "Write a short paragraph describing the dragon's cave. Use at least four expanded noun phrases and make your reader feel nervous!"
+            "mild": [
+              "Look at the bars. Which fraction is greater?",
+              "- 1/3 [bar 1/3]",
+              "- 1/6 [bar 1/6]",
+              "Copy these and write < or > in each circle:",
+              "- 1/2 ◯ 1/4",
+              "- 1/8 ◯ 1/3",
+              "- 1/5 ◯ 1/10",
+              "Finish the rule: The greater the denominator, the ___ the unit fraction."
+            ],
+            "spicy": [
+              "Write these in order. Start with the smallest: 1/9, 1/3, 1/12, 1/5, 1/7",
+              "Find all the unit fractions that are greater than 1/8 but less than 1/4.",
+              "Explain to a friend how you know."
+            ],
+            "hot": [
+              "These unit fractions are in order, greatest first, but two denominators are hidden: 1/4, 1/?, 1/?, 1/9. What could the hidden denominators be? Find all the possible answers.",
+              "Mia ate 1/3 of her pizza. Leo ate 1/4 of his pizza. Leo says, \"I ate more pizza than you!\" Could Leo be right? Explain with a drawing."
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-maths-3",
+          "day": "Lesson 3",
+          "subject": "Maths",
+          "emoji": "🔢",
+          "title": "What is a numerator?",
+          "objective": "understand the numerators of non-unit fractions.",
+          "challenges": {
+            "mild": [
+              "What fraction of each bar is shaded?",
+              "- A [bar 3/5]",
+              "- B [bar 1/4]",
+              "- C [bar 5/8]",
+              "Which bar shows a unit fraction? How do you know?",
+              "Finish the sentence: The numerator tells me how many parts are ___."
+            ],
+            "spicy": [
+              "Fill in the gaps:",
+              "- 3/8 is equal to ___ lots of 1/8.",
+              "- 5/6 is equal to 5 lots of ___.",
+              "- ___ is equal to 4 lots of 1/9.",
+              "Draw your own bar and shade a non-unit fraction. Write one sentence about its numerator and one about its denominator."
+            ],
+            "hot": [
+              "Draw 7 pieces of fruit using three different kinds. You must be able to describe only ONE kind with a unit fraction. Can you find another way to do it?",
+              "True or false? A non-unit fraction is always greater than a unit fraction. Prove your answer with an example."
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-reading-1",
+          "day": "Lesson 1",
+          "subject": "Reading",
+          "emoji": "📖",
+          "title": "My Shadow: word detectives",
+          "objective": "understand the meaning of new words in a poem.",
+          "challenges": {
+            "mild": [
+              "Find these words in the poem: notion, dew, coward.",
+              "Match each word to its meaning: tiny drops of water / an idea / someone who is easily scared.",
+              "Choose one of the words and use it in your own sentence."
+            ],
+            "spicy": [
+              "Find a swap word for each of these: proper (stanza 2), notion (stanza 3), shining (stanza 4). Reread each line with your swap word. Does it still make sense?",
+              "Look at the word rose in stanza 4. It has more than one meaning. Which meaning does the poet use? How do you know?"
+            ],
+            "hot": [
+              "The poet says the shadow shoots up \"like an india-rubber ball\". Why is this a good way to describe it?",
+              "Now write your own comparison for when the shadow gets tiny: \"And he sometimes gets so little, like ___\". Explain why you chose it."
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-reading-2",
+          "day": "Lesson 2",
+          "subject": "Reading",
+          "emoji": "📖",
+          "title": "My Shadow: fact finders",
+          "objective": "retrieve information from a poem by skimming and scanning.",
+          "challenges": {
+            "mild": [
+              "Scan the poem for these words: heels, coward, buttercup. Write the stanza number for each one.",
+              "What does the shadow do when the child jumps into bed? (stanza 1)"
+            ],
+            "spicy": [
+              "How do proper children grow? Find and copy the words that tell you. (stanza 2)",
+              "What did the child find on every buttercup? (stanza 4)",
+              "What time of day is it in stanza 4? Find and copy the words that prove it."
+            ],
+            "hot": [
+              "Be the teacher! Write three quiz questions about the poem. Each one must be about a different stanza, and one must start with \"Find and copy\".",
+              "Write the answers and the stanza numbers on the back.",
+              "Swap with a friend and mark each other's answers."
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-reading-3",
+          "day": "Lesson 3",
+          "subject": "Reading",
+          "emoji": "📖",
+          "title": "My Shadow: prove it!",
+          "objective": "use evidence from a poem to explain and justify my ideas.",
+          "challenges": {
+            "mild": [
+              "Does the child think the shadow is funny, annoying or lazy? Choose one.",
+              "Finish the sentence: I think the shadow is ___ because the poem says \"___\"."
+            ],
+            "spicy": [
+              "\"The child thinks he is braver than his shadow.\" Do you agree or disagree?",
+              "Prove it with a quotation from stanza 3.",
+              "Explain how your quotation proves it. Use the word because."
+            ],
+            "hot": [
+              "The poem says the shadow was \"fast asleep in bed\". Use what you know about light to explain what really happened that morning.",
+              "Why do you think the poet wrote about the shadow as if it were a person? Use at least one quotation to prove your idea."
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-writing-1",
+          "day": "Lesson 1",
+          "subject": "Writing",
+          "emoji": "✏️",
+          "title": "My favourite holiday moment",
+          "objective": "write a recount of my favourite moment over the holidays.",
+          "challenges": {
+            "mild": [
+              "Write four sentences about your favourite moment. Start them with: First, Next, After that, Finally.",
+              "Add one sentence about how you felt: I felt ___ because ___."
+            ],
+            "spicy": [
+              "Write a paragraph about your favourite moment. Include:",
+              "- three time adverbials (e.g. Later that day,)",
+              "- two expanded noun phrases (e.g. the sparkling, colourful lights)",
+              "- one sentence about your feelings"
+            ],
+            "hot": [
+              "Write your recount so the reader feels like they were there. Start right in the middle of the most exciting part!",
+              "Show how you felt without naming the feeling (e.g. My cheeks hurt from smiling).",
+              "Read it again and make two sentences even better."
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-writing-2",
+          "day": "Lesson 2",
+          "subject": "Writing",
+          "emoji": "✏️",
+          "title": "What colours mean to me",
+          "objective": "explore different colours and what they mean to me.",
+          "challenges": {
+            "mild": [
+              "Choose three colours.",
+              "For each colour, draw one thing and write two words that it makes you think of."
+            ],
+            "spicy": [
+              "Choose one colour and describe it with all five senses.",
+              "What does it look like, sound like, smell like, taste like and feel like?",
+              "Try to think of ideas that nobody else will have!"
+            ],
+            "hot": [
+              "A colour can mean different things. Red could mean danger to one person and good luck to another.",
+              "Choose a colour and think of two very different feelings it could give people.",
+              "Write a few sentences to explain both. Which one is closest to how you feel, and why?"
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-writing-3",
+          "day": "Lesson 3",
+          "subject": "Writing",
+          "emoji": "✏️",
+          "title": "Colour similes",
+          "objective": "write similes linked to colours.",
+          "challenges": {
+            "mild": [
+              "Finish these similes:",
+              "- Green smells like ___.",
+              "- Blue feels like ___.",
+              "- Yellow feels like ___.",
+              "Now add an adjective to make one of them better."
+            ],
+            "spicy": [
+              "Write three colour similes. Use a different trick in each one:",
+              "- alliteration (words that start with the same sound)",
+              "- a powerful adjective",
+              "- onomatopoeia (a sound word, like crackle)"
+            ],
+            "hot": [
+              "Write two colour similes that rhyme with each other.",
+              "Now turn one simile into a metaphor. Take out like and say the colour IS something (e.g. Red is a clenched fist).",
+              "Which is more powerful, your simile or your metaphor? Explain why."
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-science-1",
+          "day": "Lesson 1",
+          "subject": "Connected Learning",
+          "emoji": "🔦",
+          "title": "Light sources",
+          "objective": "identify natural and artificial light sources.",
+          "challenges": {
+            "mild": [
+              "Sort these into three groups: a star, a lamp, a mirror, lightning, a metal spoon, a torch.",
+              "Your groups are: natural light source, artificial light source, not a light source.",
+              "Finish the sentence: A light source is something that ___."
+            ],
+            "spicy": [
+              "Ben says, \"My mirror is a light source because it is so bright!\" Write a reply to Ben. Use the word reflect.",
+              "How could you test it to show Ben who is right?"
+            ],
+            "hot": [
+              "A firefly is an insect that glows in the dark. Is it a light source? Is it natural or artificial? Explain how you know.",
+              "Now imagine a night with no artificial light anywhere. What could still help you to see? For each thing, say if it makes its own light or reflects light."
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-science-2",
+          "day": "Lesson 2",
+          "subject": "Connected Learning",
+          "emoji": "🔦",
+          "title": "We need light to see",
+          "objective": "recognise that we need light to see and that dark is the absence of light.",
+          "challenges": {
+            "mild": [
+              "Finish the sentences: Dark means there is no ___. We need light to ___.",
+              "Draw two pictures of the dark box: one with the flap closed and one with the flap open. Label what you could see."
+            ],
+            "spicy": [
+              "You lift the blanket and now you can see the toy underneath. What changed? Explain using the words light, dark and see.",
+              "Draw a diagram with a torch, a toy and an eye. Add arrows to show how the light travels so that you can see the toy."
+            ],
+            "hot": [
+              "Some people say, \"Cats can see in total darkness.\" Do you think this can be true? Use what you found out with the dark box to explain.",
+              "Your bedroom looks very dark at first, but after a while you can see shapes. Why does this happen in your bedroom but not in total darkness?"
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-spelling-1",
+          "day": "Lesson 1",
+          "subject": "Spelling",
+          "emoji": "🔤",
+          "title": "The short i sound spelt with y",
+          "objective": "spell words with the short /i/ sound spelt with y.",
+          "challenges": {
+            "mild": [
+              "Write each word with the missing letter: m_th, g_m, Eg_pt, h_mn, s_mbol.",
+              "Say each word out loud. What sound does the missing letter make?",
+              "Choose two of the words and write a sentence for each."
+            ],
+            "spicy": [
+              "Work out the spelling word for each clue:",
+              "- a song that praises God",
+              "- something strange that is hard to explain",
+              "- a stone building with triangle sides",
+              "- the words of a song",
+              "Now write your own clues for system and typical."
+            ],
+            "hot": [
+              "Write a short mystery story that uses at least six of these words: myth, gym, Egypt, pyramid, mystery, hymn, system, symbol, lyric, typical.",
+              "Can you find three more words where y makes a short /i/ sound in the middle of the word? Use a dictionary to check them."
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-english-1",
+          "day": "Lesson 1",
+          "subject": "Extended English",
+          "emoji": "🎵",
+          "title": "Finding rhyming words",
+          "objective": "find rhyming words.",
+          "challenges": {
+            "mild": [
+              "Write three words that rhyme with wave.",
+              "Write three words that rhyme with wings.",
+              "Read them out loud to a friend. Do they have the same end sound?"
+            ],
+            "spicy": [
+              "Rhyming words can have different spellings, like bear and scare.",
+              "Find four words that rhyme with high. Use at least two different spellings of the end sound.",
+              "Do the same for ate."
+            ],
+            "hot": [
+              "Find a rhyming word with two or more syllables for each of these: sea, day, light.",
+              "Now write two lines that rhyme. End one of the lines with one of your long words.",
+              "Which words are hard to rhyme? Find one and explain why."
+            ]
+          }
+        },
+        {
+          "id": "2027-01-04-pshe-1",
+          "day": "Lesson 1",
+          "subject": "PSHE",
+          "emoji": "🤝",
+          "title": "Healthy friendships",
+          "objective": "think about what makes a friendship healthy.",
+          "challenges": {
+            "mild": [
+              "Draw two friends who have a healthy friendship.",
+              "Around your picture, write three things that good friends do.",
+              "Finish the sentence: A good friend ___ because ___."
+            ],
+            "spicy": [
+              "\"Good friends never argue.\" Do you agree, disagree, or does it depend?",
+              "Give two reasons for your answer. Remember: say \"someone\", not a real name."
+            ],
+            "hot": [
+              "Write a friendship card that belongs in the IT DEPENDS zone. It should make people think!",
+              "Explain what would make it healthy and what would make it not healthy.",
+              "What could someone do if a friendship stops feeling healthy?"
+            ]
           }
         }
       ]
